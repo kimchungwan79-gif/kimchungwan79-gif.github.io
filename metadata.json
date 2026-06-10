@@ -1,0 +1,6 @@
+{
+  "name": "김충완 포트폴리오",
+  "description": "LX 인터내셔널(LX International) 김충완의 공식 포트폴리오 및 프로필 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
